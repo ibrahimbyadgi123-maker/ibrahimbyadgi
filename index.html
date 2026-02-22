@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GoldenCrust Biscuits🍪</title>
+<link rel="stylesheet" href="home.html">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #fff8f0;
+    color: #5a3e2b;
+}
+
+/* Header */
+header {
+    background: #8b5e3c;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffd8a8;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1606312619070-d48b4c652a52') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    padding: 12px 30px;
+    border: none;
+    background: #ffb347;
+    color: #5a3e2b;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #ffa500;
+    color: white;
+}
+
+/* Gallery Section */
+.gallery {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+    background: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media(max-width: 1100px){
+    .grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 700px){
+    .grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2{
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>GoldenCrust Biscuits🍪</h1>
+    <nav>
+       <a href="home.html">product</a>
+        <a href="about.html">About</a>
+        <a href="form.html">Contact</a><a href="home.html"></a>
+    
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Fresh Cookies & Delicious Biscuits</h2>
+        <p>Handcrafted with love, baked to perfection.</p>
+        <a href="home.html"><button>Order Now</button></a>
+    </div>
+</section>
+
+<section class="gallery">
+    <h2>Our Delicious Collection</h2>
+    <div class="grid">
+
+        <!-- 25 Images -->
+        <img src="71sfveY0XrL (1).jpg" alt="Lotus Biscoff">
+        <img src="southern.jpg" alt="Southern Biscuits">
+        <img src="sandwich.jpg" alt="sandwich Biscuits">
+        <img src="ragi.jpg" alt="Ragi Biscuits">
+        <img src="peanut biscits.jpg" alt="Peanut Biscuits">
+
+        <img src="osmania.jpg" alt="Osmania Biscuits">
+        <img src="lemon.webp" alt="Lemon Biscuits">
+        <img src="indian biscuits.webp" alt="Indian Biscuits">
+        <img src="enikoen.jpg" alt="Enikorn Biscuits">
+        <img src="easy choco.jpg" alt="Easy Choco Biscuits">
+
+        <img src="cookies.jpg" alt="Cokkies🍪">
+        <img src="cocnut.webp" alt="Coconut Biscuits">
+        <img src="choco bis.jpg" alt="Choco Biscuits">
+        <img src="chocalate bis.webp" alt="Chocalate Biscuits">
+        <img src="chip bis.jpg" alt="Chip Biscuits">
+
+        <img src="bakery style.jpg" alt="Jaina Biscuits">
+        <img src="cokk.jpg" alt="Bakery Biscuits">
+        <img src="cookies.jpg" alt="Almond Biscuits">
+        <img src="cook9.jpg" alt="French Biscuits">
+        <img src="cook8.jpg" alt="Chewy Biscuits">
+
+        <img src="cook6.jpg" alt="Italian Biscuits">
+        <img src="cook5.jpg" alt="Strawbery Biscuits">
+        <img src="cook4.jpg" alt="London Biscuits">
+        <img src="cook3.jpg" alt="Condensed Biscuits">
+        <img src="crunchy.webp" alt="Jam Biscuits">
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Sweet Cravings Bakery | Freshly Baked Happiness 🍪
+</footer>
+
+</body>
+</html>

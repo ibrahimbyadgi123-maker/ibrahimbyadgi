@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+ nav{
+    display: flex;
+    background-color: bisque;
+    justify-content: space-between;
+    height: 50px;
+    text-align:center;
+    padding: 20px;
+
+}
+nav,input{
+    height: 20px;
+    
+}
+nav-links{
+    display: flex;
+    gap: 20px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.nav-links,::placeholder{
+    height: 50px;
+    
+}
+.container{
+    display: flex;
+    flex-direction: row;
+   flex-wrap:wrap;
+}
+.products{
+    padding: 30px;
+    height: fit-content;
+    border: 1px solid black;
+    margin: 20px;
+}
+.products{
+    background-color: bisque;
+}
+.products,button{
+    background-color: blanchedalmond;
+   text-align: center;
+    
+    border: none;
+   
+}
+.products button:hover{
+    background-color: grey;
+}
+.nav-links:hover{
+    height: 20px;
+}
+
+
